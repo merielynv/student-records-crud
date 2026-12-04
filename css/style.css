@@ -1,0 +1,52 @@
+<<<<<<< HEAD
+=======
+/*DELETE FEATURE Style*/
+:root {
+  --ink: #1f2933;
+  --muted: #5f6c7b;
+  --paper: #f5f7fa;
+  --card: #ffffff;
+  --line: #d9e0e7;
+  --accent: #1f5f8b;
+  --stripe: #eef3f8;
+  --danger: #c62828;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+}
+h1 { text-align: center; margin: 0 0 1.5rem; font-weight: 600; }
+body > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+
+#student-form {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1fr;
+  gap: .75rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+}
+#student-form button { grid-column: span 3; }
+#student-form #cancel-btn { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+#student-form #cancel-btn[hidden] { display: none; }
+
+input {
+  padding: .6rem .7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+  width: 100%;
+}
+input:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+#search {
+  display: block;
+  width: 100%;
+>>>>>>> 5d66947481d771c2be0d5ecc565d2a3c0971d3a3
