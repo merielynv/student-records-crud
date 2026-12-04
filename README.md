@@ -65,3 +65,4 @@ Team motto: TBD
 Personal motto (Nonsol): almost there Taiwan!
 Personal motto (Nanos): Code
 Personal motto (Napa): I am doom
+Personal motto (Mulles): I am groot!
