@@ -60,3 +60,5 @@ Open <http://localhost:8083/student-records-crud/> in your browser.
 3. Pull the latest `main` before starting work each session.
 4. Commit small and often, using prefixes like `feat:`, `fix:`, `docs:`, `style:`, `chore:`.
 5. Database structure changes go into `database/database.sql` through a PR.
+
+Team motto: Code together, ship together.
