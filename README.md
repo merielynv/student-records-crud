@@ -61,4 +61,4 @@ Open <http://localhost:8083/student-records-crud/> in your browser.
 4. Commit small and often, using prefixes like `feat:`, `fix:`, `docs:`, `style:`, `chore:`.
 5. Database structure changes go into `database/database.sql` through a PR.
 
-Team motto: TBD
+Team motto: Every expert was once a beginner
