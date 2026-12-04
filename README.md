@@ -64,3 +64,4 @@ Open <http://localhost:8083/student-records-crud/> in your browser.
 Team motto: TBD
 Personal motto (Nonsol): almost there Taiwan!
 Personal motto (Nanos): Code
+Personal motto (Napa): I am doom
