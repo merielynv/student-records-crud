@@ -62,3 +62,4 @@ Open <http://localhost:8083/student-records-crud/> in your browser.
 5. Database structure changes go into `database/database.sql` through a PR.
 
 Team motto: TBD
+Personal motto (Nonsol): almost there Taiwan!
