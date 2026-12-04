@@ -17,11 +17,18 @@ $name = trim($data['name'] ?? '');
 $course = trim($data['course'] ?? '');
 $year_level = $data['year_level'] ?? null;
 
-// Validate required fields
-if ($name === '' || $course === '' || $year_level === null || $year_level === '') {
+// Validate required fields and input types
+if (
+    !is_string($data['name'] ?? null) ||
+    !is_string($data['course'] ?? null) ||
+    $name === '' ||
+    $course === '' ||
+    $year_level === null ||
+    $year_level === ''
+) {
     respond([
         'success' => false,
-        'message' => 'All fields are required.'
+        'message' => 'All fields are required and must be valid.'
     ], 400);
 }
 
