@@ -1,0 +1,76 @@
+/*DELETE FEATURE Style*/
+:root {
+  --ink: #1f2933;
+  --muted: #5f6c7b;
+  --paper: #f5f7fa;
+  --card: #ffffff;
+  --line: #d9e0e7;
+  --accent: #1f5f8b;
+  --stripe: #eef3f8;
+  --danger: #c62828;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+}
+h1 { text-align: center; margin: 0 0 1.5rem; font-weight: 600; }
+body > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+
+#student-form {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1fr;
+  gap: .75rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+}
+#student-form button { grid-column: span 3; }
+#student-form #cancel-btn { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+#student-form #cancel-btn[hidden] { display: none; }
+
+input {
+  padding: .6rem .7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+  width: 100%;
+}
+input:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+#search { margin-bottom: 1rem; background: var(--card); }
+
+button {
+  padding: .55rem 1rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+button:hover { filter: brightness(1.1); }
+.delete-btn { background: var(--danger); margin-left: .4rem; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+th, td { padding: .7rem .9rem; text-align: left; }
+thead th { background: var(--accent); color: #fff; font-weight: 600; }
+tbody tr:nth-child(even) { background: var(--stripe); }
+td.empty { text-align: center; color: var(--muted); padding: 1.5rem; }
+
+@media (max-width: 560px) {
+  #student-form { grid-template-columns: 1fr; }
+  #student-form button { grid-column: auto; }
+}
